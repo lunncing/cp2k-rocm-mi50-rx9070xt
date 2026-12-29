@@ -1,0 +1,21 @@
+CP2K ROCm overlay — licensing by component
+
+This is a mixed-license repository. There is no single license for this tree.
+
+The MIT + No Capture License (MITNC-1.1) applies only to the following
+independent original works by NoWr, to the extent NoWr holds the rights:
+
+  * tools/stage8-validation/parse_compare.py, a standalone output parser;
+  * original explanatory prose in README.md, SPEC_*.md, docs/*.md and
+    tools/stage8-validation/README.md, excluding reproduced code and quotes.
+
+Full terms and copyright: LICENSES/LicenseRef-MITNC-1.1.txt
+This is a source-available license, not the MIT License.
+
+This notice imposes no additional conditions on CP2K, its modifications,
+patches, tests, runtime and build helpers, or third-party material. Retain
+all existing notices and apply the terms of each component. In particular,
+files marked GPL-2.0-or-later or BSD-3-Clause retain their stated licenses.
+The historical packages under releases/ retain their own terms; see
+releases/stage6-r3/LICENSE and releases/stage6-r3/NOTICE. Prior releases,
+including source archives and binaries, are not relicensed by this notice.
