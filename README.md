@@ -78,3 +78,9 @@ RX 改用其绝对包装入口。完整退出码记录、tmux、双作业组织�
 - [Stage 6 r3](https://github.com/lunncing/cp2k-rocm-mi50/releases/tag/v2026.2-mi50-stage6-r3)。
 
 历史 tag、资产与手册原件保留。当前日常操作和 Stage 8 验证边界以上述新手册为准。
+
+## 许可范围
+
+本仓库按组件分别授权。NoWr 独立编写的[输出解析器](tools/stage8-validation/parse_compare.py)和原创说明文字采用 [MIT + No Capture License（MITNC-1.1）](LICENSES/LicenseRef-MITNC-1.1.txt)。
+
+这不是对 CP2K 整体的重新授权。CP2K 源码、衍生改动、补丁和构建工具保留各自适用的 GPL、BSD 等条款；历史发布包不变。具体边界见[分项许可](LICENSE)。
